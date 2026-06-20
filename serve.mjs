@@ -47,8 +47,16 @@ const server = createServer(async (req, res) => {
     res.writeHead(200, { 'Content-Type': MIME_TYPES[ext] || 'application/octet-stream' });
     res.end(content);
   } catch {
-    res.writeHead(404, { 'Content-Type': 'text/plain' });
-    res.end('404 Not Found');
+    // Clean URL fallback: try appending .html (mirrors Vercel's cleanUrls behavior)
+    try {
+      const htmlPath = join(ROOT, pathname + '.html');
+      const content = await readFile(htmlPath);
+      res.writeHead(200, { 'Content-Type': 'text/html' });
+      res.end(content);
+    } catch {
+      res.writeHead(404, { 'Content-Type': 'text/plain' });
+      res.end('404 Not Found');
+    }
   }
 });
 

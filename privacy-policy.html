@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — Zhed Consulting</title>
+  <meta name="description" content="Privacy Policy for Zhed Consulting. Learn how we collect, use, and protect your information.">
+  <meta name="robots" content="noindex, follow">
+  <link rel="canonical" href="https://zhedconsulting.com/privacy-policy">
+  <link rel="icon" href="/brand_assets/favicon.png" type="image/png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&display=swap" rel="stylesheet"></noscript>
+
+  <link rel="stylesheet" href="/tailwind.min.css">
+
+  <style>
+    :root {
+      --bg:           #0c0c0e;
+      --bg-elevated:  #141416;
+      --text:         #f2f2f3;
+      --text-muted:   #9b9ba3;
+      --accent:       #c9a84c;
+      --accent-bright:#dfc06a;
+      --accent-dim:   rgba(201,168,76,0.14);
+      --accent-glow:  rgba(201,168,76,0.32);
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: "DM Sans", system-ui, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      text-rendering: optimizeLegibility;
+    }
+
+    .font-display { font-family: "Instrument Serif", Georgia, serif; }
+    .font-body    { font-family: "DM Sans", system-ui, sans-serif; }
+
+    #main-nav { transition: background-color 0.3s ease, border-color 0.3s ease; }
+    #main-nav.nav-scrolled {
+      background-color: rgba(12,12,14,0.93);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid rgba(255,255,255,0.06);
+    }
+
+    .btn-primary {
+      background-color: var(--accent);
+      color: var(--bg);
+      box-shadow: 0 1px 2px rgba(0,0,0,0.4), 0 8px 24px -4px var(--accent-glow), 0 2px 8px -2px rgba(201,168,76,0.2);
+      transition: background-color 0.2s ease, box-shadow 0.2s ease, opacity 0.2s ease;
+    }
+    .btn-primary:hover {
+      background-color: var(--accent-bright);
+      box-shadow: 0 1px 2px rgba(0,0,0,0.4), 0 12px 32px -4px var(--accent-glow), 0 4px 12px -2px rgba(201,168,76,0.3);
+    }
+    .btn-primary:active { opacity: 0.88; }
+
+    .footer-link { color: var(--text-muted); transition: color 0.2s ease; }
+    .footer-link:hover { color: var(--accent); }
+    .footer-link:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
+
+    /* Legal page styles */
+    .legal-section {
+      border-top: 1px solid rgba(255,255,255,0.06);
+      padding-top: 2rem;
+      margin-top: 2rem;
+    }
+    .legal-section:first-of-type {
+      border-top: none;
+      padding-top: 0;
+      margin-top: 0;
+    }
+    .legal-h2 {
+      font-family: "Instrument Serif", Georgia, serif;
+      font-size: 1.25rem;
+      color: var(--text);
+      margin-bottom: 0.875rem;
+      letter-spacing: -0.01em;
+    }
+    .legal-p {
+      font-family: "DM Sans", system-ui, sans-serif;
+      font-size: 0.9375rem;
+      line-height: 1.75;
+      color: var(--text-muted);
+      margin-bottom: 0.75rem;
+    }
+    .legal-p:last-child { margin-bottom: 0; }
+    .legal-ul {
+      list-style: none;
+      padding: 0;
+      margin: 0.5rem 0 0.75rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.4rem;
+    }
+    .legal-ul li {
+      font-family: "DM Sans", system-ui, sans-serif;
+      font-size: 0.9375rem;
+      line-height: 1.7;
+      color: var(--text-muted);
+      padding-left: 1.25rem;
+      position: relative;
+    }
+    .legal-ul li::before {
+      content: "—";
+      position: absolute;
+      left: 0;
+      color: var(--accent);
+      font-size: 0.75rem;
+      top: 0.22em;
+    }
+    .legal-link {
+      color: var(--accent);
+      text-decoration: none;
+      border-bottom: 1px solid rgba(201,168,76,0.3);
+      transition: border-color 0.2s ease, color 0.2s ease;
+    }
+    .legal-link:hover {
+      color: var(--accent-bright);
+      border-color: var(--accent-bright);
+    }
+    .effective-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: var(--accent-dim);
+      border: 1px solid rgba(201,168,76,0.2);
+      border-radius: 4px;
+      padding: 0.375rem 0.75rem;
+      font-family: "DM Sans", system-ui, sans-serif;
+      font-size: 0.75rem;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav id="main-nav" class="fixed inset-x-0 top-0 z-50" aria-label="Main navigation">
+    <div class="mx-auto flex w-full max-w-6xl items-center justify-between px-5 py-4 sm:px-8 lg:px-12">
+
+      <a href="/" class="font-body text-[0.6875rem] font-medium uppercase tracking-[0.22em] transition-colors duration-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-[var(--accent)] focus-visible:outline-offset-2 focus-visible:rounded" style="color:var(--accent);">
+        Zhed Consulting
+      </a>
+
+      <ul class="hidden items-center gap-7 md:flex" role="list">
+        <li><a href="/#system"  class="font-body text-[0.6875rem] font-medium uppercase tracking-[0.14em] text-[var(--text-muted)] transition-colors duration-200 hover:text-[var(--text)]">How It Works</a></li>
+        <li><a href="/#proof"   class="font-body text-[0.6875rem] font-medium uppercase tracking-[0.14em] text-[var(--text-muted)] transition-colors duration-200 hover:text-[var(--text)]">Results</a></li>
+        <li><a href="/#fit"     class="font-body text-[0.6875rem] font-medium uppercase tracking-[0.14em] text-[var(--text-muted)] transition-colors duration-200 hover:text-[var(--text)]">Who It's For</a></li>
+        <li><a href="/#faq"     class="font-body text-[0.6875rem] font-medium uppercase tracking-[0.14em] text-[var(--text-muted)] transition-colors duration-200 hover:text-[var(--text)]">FAQ</a></li>
+      </ul>
+
+      <div class="hidden md:block">
+        <a href="/#book" class="btn-primary font-body inline-flex items-center justify-center rounded-md px-5 py-2.5 text-[0.75rem] font-semibold tracking-wide">
+          Book a Strategy Call
+        </a>
+      </div>
+
+      <button id="nav-toggle" class="flex h-8 w-8 flex-col items-center justify-center gap-[5px] md:hidden" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-menu">
+        <span class="block h-px w-5 bg-[var(--text-muted)] transition-opacity duration-200"></span>
+        <span class="block h-px w-5 bg-[var(--text-muted)] transition-opacity duration-200"></span>
+        <span class="block h-px w-5 bg-[var(--text-muted)] transition-opacity duration-200"></span>
+      </button>
+    </div>
+
+    <div id="mobile-menu" class="hidden border-t md:hidden" style="border-color:rgba(255,255,255,0.05); background-color:rgba(12,12,14,0.97); backdrop-filter:blur(16px);">
+      <ul class="flex flex-col px-5 pt-3 pb-2" role="list">
+        <li><a href="/#system"  class="mobile-link block py-3 font-body text-sm font-medium text-[var(--text-muted)] transition-colors duration-200 hover:text-[var(--text)]">How It Works</a></li>
+        <li><a href="/#proof"   class="mobile-link block py-3 font-body text-sm font-medium text-[var(--text-muted)] transition-colors duration-200 hover:text-[var(--text)]">Results</a></li>
+        <li><a href="/#fit"     class="mobile-link block py-3 font-body text-sm font-medium text-[var(--text-muted)] transition-colors duration-200 hover:text-[var(--text)]">Who It's For</a></li>
+        <li><a href="/#faq"     class="mobile-link block py-3 font-body text-sm font-medium text-[var(--text-muted)] transition-colors duration-200 hover:text-[var(--text)]">FAQ</a></li>
+      </ul>
+      <div class="px-5 pb-5 pt-2">
+        <a href="/#book" class="mobile-link btn-primary font-body inline-flex w-full items-center justify-center rounded-md px-6 py-3.5 text-sm font-semibold tracking-wide">
+          Book a Strategy Call
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- MAIN CONTENT -->
+  <main class="mx-auto w-full max-w-3xl px-5 sm:px-8 lg:px-12" style="padding-top: 7rem; padding-bottom: 5rem;">
+
+    <!-- Page header -->
+    <div style="margin-bottom: 3rem;">
+      <div style="margin-bottom: 1.25rem;">
+        <span class="effective-badge">Privacy Policy</span>
+      </div>
+      <h1 class="font-display" style="font-size: clamp(2rem, 5vw, 2.75rem); line-height: 1.15; letter-spacing: -0.03em; color: var(--text); margin-bottom: 1rem;">
+        How We Handle<br><em>Your Information</em>
+      </h1>
+      <p class="font-body" style="font-size: 0.9375rem; line-height: 1.7; color: var(--text-muted);">
+        Effective Date: June 19, 2026 &nbsp;·&nbsp; Last Updated: June 19, 2026
+      </p>
+    </div>
+
+    <!-- Intro -->
+    <div class="legal-section">
+      <p class="legal-p">
+        Zhed Consulting ("we," "us," or "our") operates this website at zhedconsulting.com. This Privacy Policy explains what information we collect when you visit or interact with our site, how we use it, and your rights regarding that information.
+      </p>
+      <p class="legal-p">
+        Questions? Reach us at <a href="mailto:zhedconsulting@gmail.com" class="legal-link">zhedconsulting@gmail.com</a>.
+      </p>
+    </div>
+
+    <!-- Section 1 -->
+    <div class="legal-section">
+      <h2 class="legal-h2">1. Information We Collect</h2>
+      <p class="legal-p"><strong style="color:var(--text); font-weight:600;">From our Lead Audit form, we collect:</strong></p>
+      <ul class="legal-ul">
+        <li>Your email address</li>
+        <li>Business type and industry</li>
+        <li>Estimated monthly revenue</li>
+        <li>Current ad spend</li>
+        <li>Lead volume and booking rate</li>
+      </ul>
+      <p class="legal-p"><strong style="color:var(--text); font-weight:600;">When you book a strategy call, we collect:</strong></p>
+      <ul class="legal-ul">
+        <li>Your name</li>
+        <li>Email address</li>
+        <li>Phone number (if provided)</li>
+        <li>Preferred date and time</li>
+      </ul>
+      <p class="legal-p"><strong style="color:var(--text); font-weight:600;">Automatically collected when you visit:</strong></p>
+      <ul class="legal-ul">
+        <li>Browser type and device type</li>
+        <li>IP address and approximate location</li>
+        <li>Pages visited and time spent on site</li>
+        <li>Referring URL</li>
+        <li>Cookies set by embedded third-party tools (see Section 5)</li>
+      </ul>
+    </div>
+
+    <!-- Section 2 -->
+    <div class="legal-section">
+      <h2 class="legal-h2">2. How We Use Your Information</h2>
+      <p class="legal-p">We use your information to:</p>
+      <ul class="legal-ul">
+        <li>Respond to your inquiry or deliver your free lead audit report</li>
+        <li>Schedule and confirm strategy calls</li>
+        <li>Follow up about our services via email, phone, or text</li>
+        <li>Improve our website and service offerings</li>
+        <li>Run and optimize paid advertising campaigns (where applicable)</li>
+      </ul>
+      <p class="legal-p">
+        We do <strong style="color:var(--text); font-weight:600;">not</strong> sell your personal information to third parties.
+      </p>
+    </div>
+
+    <!-- Section 3 -->
+    <div class="legal-section">
+      <h2 class="legal-h2">3. Third-Party Services</h2>
+      <p class="legal-p">Your information may be processed by the following platforms as part of our operations:</p>
+      <ul class="legal-ul">
+        <li><strong style="color:var(--text); font-weight:600;">GoHighLevel (GHL)</strong> — Our CRM. Form submissions and calendar bookings are stored and managed here. GoHighLevel's own privacy policy governs data processed through their platform.</li>
+        <li><strong style="color:var(--text); font-weight:600;">Meta (Facebook/Instagram)</strong> — We run paid advertising campaigns. If you interact with our ads, Meta's data practices apply.</li>
+        <li><strong style="color:var(--text); font-weight:600;">Google Ads</strong> — We may run search advertising campaigns. Google's privacy policy applies to any ad interactions.</li>
+      </ul>
+      <p class="legal-p">These third parties operate independently. We are not responsible for their data practices.</p>
+    </div>
+
+    <!-- Section 4 -->
+    <div class="legal-section">
+      <h2 class="legal-h2">4. Cookies</h2>
+      <p class="legal-p">
+        Our website and embedded tools — including the GoHighLevel calendar booking widget — may use cookies to function properly. Cookies are small files stored on your device that help tools remember your session and preferences.
+      </p>
+      <p class="legal-p">
+        You can disable cookies in your browser settings at any time. Note that some features of our site may not function correctly if cookies are disabled.
+      </p>
+    </div>
+
+    <!-- Section 5 -->
+    <div class="legal-section">
+      <h2 class="legal-h2">5. Data Retention</h2>
+      <p class="legal-p">
+        We retain your information for as long as necessary to provide our services or as required by law. If you'd like your data removed, email us at <a href="mailto:zhedconsulting@gmail.com" class="legal-link">zhedconsulting@gmail.com</a> and we will delete it within 30 days.
+      </p>
+    </div>
+
+    <!-- Section 6 -->
+    <div class="legal-section">
+      <h2 class="legal-h2">6. Your Rights</h2>
+      <p class="legal-p">You have the right to:</p>
+      <ul class="legal-ul">
+        <li>Request access to the personal data we hold about you</li>
+        <li>Request correction or deletion of your data</li>
+        <li>Opt out of follow-up communications at any time</li>
+      </ul>
+      <p class="legal-p">
+        To exercise any of these rights, contact us at <a href="mailto:zhedconsulting@gmail.com" class="legal-link">zhedconsulting@gmail.com</a>.
+      </p>
+    </div>
+
+    <!-- Section 7 -->
+    <div class="legal-section">
+      <h2 class="legal-h2">7. Children's Privacy</h2>
+      <p class="legal-p">
+        This website is not directed to individuals under the age of 18. We do not knowingly collect personal information from minors. If you believe a minor has submitted information through our site, contact us and we will remove it promptly.
+      </p>
+    </div>
+
+    <!-- Section 8 -->
+    <div class="legal-section">
+      <h2 class="legal-h2">8. Changes to This Policy</h2>
+      <p class="legal-p">
+        We may update this Privacy Policy from time to time. The "Last Updated" date at the top of this page reflects the most recent version. Your continued use of the site after any changes constitutes acceptance of the updated policy.
+      </p>
+    </div>
+
+    <!-- Section 9 -->
+    <div class="legal-section">
+      <h2 class="legal-h2">9. Contact</h2>
+      <p class="legal-p">
+        Zhed Consulting<br>
+        Metro Detroit, Michigan<br>
+        <a href="mailto:zhedconsulting@gmail.com" class="legal-link">zhedconsulting@gmail.com</a>
+      </p>
+    </div>
+
+    <!-- Back link -->
+    <div style="margin-top: 3.5rem; padding-top: 2rem; border-top: 1px solid rgba(255,255,255,0.06);">
+      <a href="/" class="font-body text-[0.8125rem] font-medium uppercase tracking-[0.12em] transition-colors duration-200" style="color:var(--text-muted);" onmouseover="this.style.color='var(--accent)'" onmouseout="this.style.color='var(--text-muted)'">
+        ← Back to Home
+      </a>
+    </div>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer aria-label="Site footer" style="background-color:var(--bg); border-top:1px solid rgba(255,255,255,0.06);">
+    <div class="mx-auto w-full max-w-6xl px-5 py-12 sm:px-8 sm:py-14 lg:px-12">
+      <div class="flex flex-col gap-8 sm:flex-row sm:items-start sm:justify-between">
+        <div class="max-w-xs">
+          <p class="font-display text-lg" style="color:var(--text);">Zhed Consulting</p>
+          <p class="mt-2 font-body text-sm leading-[1.6]" style="color:var(--text-muted); opacity:0.55;">
+            More booked appointments. More money.
+          </p>
+        </div>
+        <nav aria-label="Footer navigation">
+          <ul class="flex flex-wrap gap-x-6 gap-y-2.5" role="list">
+            <li><a href="/#system"  class="footer-link font-body text-sm">How It Works</a></li>
+            <li><a href="/#proof"   class="footer-link font-body text-sm">Results</a></li>
+            <li><a href="/#fit"     class="footer-link font-body text-sm">Who It's For</a></li>
+            <li><a href="/#about"   class="footer-link font-body text-sm">About</a></li>
+            <li><a href="/#faq"     class="footer-link font-body text-sm">FAQ</a></li>
+            <li><a href="/#book"    class="footer-link font-body text-sm">Book a Call</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="mt-10 flex flex-col gap-3 pt-8 sm:flex-row sm:items-center sm:justify-between" style="border-top:1px solid rgba(255,255,255,0.05);">
+        <p class="font-body text-xs" style="color:var(--text-muted); opacity:0.35;">© 2026 Zhed Consulting. All rights reserved.</p>
+        <div class="flex items-center gap-4">
+          <a href="/privacy-policy" class="footer-link font-body text-xs" style="opacity:0.5;">Privacy Policy</a>
+          <a href="/terms-of-service" class="footer-link font-body text-xs" style="opacity:0.5;">Terms of Service</a>
+          <p class="font-body text-xs" style="color:var(--text-muted); opacity:0.35;">Metro Detroit, MI</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const nav = document.getElementById('main-nav');
+    window.addEventListener('scroll', () => {
+      nav.classList.toggle('nav-scrolled', window.scrollY > 24);
+    }, { passive: true });
+
+    const toggle = document.getElementById('nav-toggle');
+    const mobileMenu = document.getElementById('mobile-menu');
+    toggle.addEventListener('click', () => {
+      const isOpen = !mobileMenu.classList.contains('hidden');
+      mobileMenu.classList.toggle('hidden', isOpen);
+      toggle.setAttribute('aria-expanded', String(!isOpen));
+    });
+    mobileMenu.querySelectorAll('.mobile-link').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+        toggle.setAttribute('aria-expanded', 'false');
+      });
+    });
+  </script>
+
+</body>
+</html>
