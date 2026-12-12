@@ -46,12 +46,7 @@
         "image": "https://zhedconsulting.com/brand_assets/og-image.png",
         "description": "Zhed Consulting helps service businesses fill their calendars with booked appointments using The Lead Engine — website, CRM, automations, and paid ads.",
         "slogan": "More booked appointments. More money.",
-        "founder": {
-          "@type": "Person",
-          "name": "Zhedrick Johnson",
-          "jobTitle": "Founder",
-          "image": "https://zhedconsulting.com/brand_assets/founder.png"
-        },
+        "founder": { "@id": "https://zhedconsulting.com/#zhedrick-johnson" },
         "address": {
           "@type": "PostalAddress",
           "addressLocality": "Metro Detroit",
@@ -63,6 +58,28 @@
           "name": "United States"
         },
         "serviceType": "Marketing Consulting"
+      },
+      {
+        "@type": "Person",
+        "@id": "https://zhedconsulting.com/#zhedrick-johnson",
+        "name": "Zhedrick Johnson",
+        "url": "https://getgutterjobs.com/zhedrick-johnson",
+        "jobTitle": "Founder",
+        "image": "https://zhedconsulting.com/brand_assets/founder.png",
+        "sameAs": [
+          "https://getgutterjobs.com/zhedrick-johnson"
+        ],
+        "worksFor": [
+          { "@id": "https://zhedconsulting.com/#organization" },
+          { "@id": "https://getgutterjobs.com/#organization" }
+        ]
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://getgutterjobs.com/#organization",
+        "name": "Get Gutter Jobs",
+        "url": "https://getgutterjobs.com/",
+        "founder": { "@id": "https://zhedconsulting.com/#zhedrick-johnson" }
       },
       {
         "@type": "Service",
@@ -1329,6 +1346,11 @@
             <div class="h-px w-7" style="background:rgba(201,168,76,0.4);"></div>
             <p class="font-display text-base italic text-[var(--text-muted)] opacity-70">Zhedrick Johnson, Founder — Zhed Consulting</p>
           </div>
+          <p class="mt-6 max-w-2xl text-sm leading-[1.7] text-[var(--text-muted)] opacity-70">
+            Zhedrick is also the founder of
+            <a href="https://getgutterjobs.com/zhedrick-johnson" class="footer-link font-medium" rel="me">Get Gutter Jobs</a>,
+            a marketing business focused specifically on helping gutter contractors generate more profitable job opportunities through Google, SEO, AI, automation, and customer reactivation.
+          </p>
         </div>
 
         <!-- Right: founder photo -->

@@ -2,5 +2,18 @@
   "installCommand": "",
   "buildCommand": "",
   "outputDirectory": ".",
-  "cleanUrls": true
+  "cleanUrls": true,
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.zhedconsulting.com"
+        }
+      ],
+      "destination": "https://zhedconsulting.com/$1",
+      "permanent": true
+    }
+  ]
 }
